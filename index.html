@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <!-- Default to dark mode -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="img/VXLogo.png" />
+    <title>PIXELVX</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="nav">
+      <nav>
+        <img src="img/VXLogo.png" alt="logo" />
+        <div class="burger" onclick="toggleMenu()">☰</div>
+        <ul id="nav-links">
+          <li><a href="#banner">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#tools">Tools</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+
+          <li>
+            <button
+              id="theme-toggle"
+              class="theme-toggle"
+              aria-label="Toggle theme"
+            >
+              <i class="fas fa-moon"></i>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Banner -->
+    <section id="banner" class="banner">
+      <!-- Light mode video -->
+      <video class="video-light" autoplay muted loop playsinline>
+        <source src="video/Bannerbackgroundlight.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+
+      <!-- Dark mode video -->
+      <video class="video-dark" autoplay muted loop playsinline>
+        <source src="video/BANNERBACKGROUND.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+
+      <img src="img/Pvxlogo.png" alt="PIXELVX Logo" />
+      <h1>PIXEL<span>VX</span></h1>
+      <h2 class="responsive-heading">
+        <span class="auto-type" id="typed-span"></span>
+      </h2>
+      <p>Driven by Vision. Defined by Experience.</p>
+    </section>
+
+    <!-- Typed.js -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+      const typedSpan = document.getElementById("typed-span");
+      var typed = new Typed("#typed-span", {
+        strings: ["Web Developer", "Graphic Designer", "UI/UX Designer"],
+        typeSpeed: 50,
+        backSpeed: 50,
+        backDelay: 1000,
+        loop: true,
+      });
+
+      function toggleMenu() {
+        const navLinks = document.getElementById("nav-links");
+        navLinks.style.display =
+          navLinks.style.display === "flex" ? "none" : "flex";
+      }
+    </script>
+
+    <!------------------------------ about------------------------------>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About Us</h2>
+        <div class="team-container">
+          <!-- UI/UX Designer Card -->
+          <div class="team-card">
+            <img src="img/uiux Designer.jpg" alt="UI/UX Designer" />
+            <h3>UI/UX Designer</h3>
+            <p class="member-name">Ariel May Estella</p>
+            <div class="layer">
+              <h3>UI/UX Designer</h3>
+              <p>
+                Crafts intuitive, user-centered designs that balance aesthetics
+                with functionality, ensuring seamless digital experiences across
+                platforms. Translates complex requirements into clear, elegant
+                interfaces through wireframing, prototyping, and usability
+                testing.
+              </p>
+              <h5>Skills</h5>
+              <ul>
+                <li>Wireframing</li>
+                <li>Prototyping</li>
+                <li>Responsive Design</li>
+                <li>Accessibility</li>
+                <li>User Research</li>
+                <li>Interaction Design</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Project Manager Card -->
+          <div class="team-card">
+            <img src="img/Project Manager.jpg" alt="Project Manager" />
+            <h3>Project Manager</h3>
+            <p class="member-name">James Erol Lagonero</p>
+            <div class="layer">
+              <h3>Project Manager</h3>
+              <p>
+                Leads projects with precision and clarity, aligning team efforts
+                with strategic objectives while maintaining efficiency.
+                Implements agile methodologies to manage timelines, resources,
+                and risks, ensuring smooth collaboration and successful delivery
+                of outcomes.
+              </p>
+              <h5>Skills</h5>
+              <ul>
+                <li>Graphic Design</li>
+                <li>Wireframing</li>
+                <li>Risk Management</li>
+                <li>Prototyping</li>
+                <li>Team Coordination</li>
+                <li>Communication</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Content Creator Card -->
+          <div class="team-card">
+            <img src="img/contentcreator.jpg" alt="Content Creator" />
+            <h3>Content Creator</h3>
+            <p class="member-name">Jessa Marie Cabile</p>
+            <div class="layer">
+              <h3>Content Creator</h3>
+              <p>
+                Develops engaging, brand-aligned content that communicates ideas
+                with clarity and impact across multiple channels. Combines
+                storytelling, copywriting, and multimedia production to create
+                narratives that resonate with audiences and strengthen brand
+                presence.
+              </p>
+              <h5>Skills</h5>
+              <ul>
+                <li>Brand Storytelling</li>
+                <li>Copywriting</li>
+                <li>SEO Content</li>
+                <li>Social Media Strategy</li>
+                <li>Graphic Design</li>
+                <li>Multimedia Production</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!------------------------------ tools---------------------------------->
+    <section id="tools" class="tools-section">
+      <h2>Tools</h2>
+      <p>
+        We use industry-standard design and development tools to craft polished
+        experiences, from responsive web layouts to custom branding assets.
+      </p>
+      <div class="cells">
+        <div class="tool">
+          <div class="cell">
+            <img src="img/icons8-html-5-48.png" alt="html logo" />
+          </div>
+          <span class="label">HTML</span>
+        </div>
+        <div class="tool">
+          <div class="cell">
+            <img src="img/icons8-css-48.png" alt="css logo" />
+          </div>
+          <span class="label">CSS</span>
+        </div>
+        <div class="tool">
+          <div class="cell">
+            <img src="img/icons8-javascript-48.png" alt="figma logo" />
+          </div>
+          <span class="label">JavaScript</span>
+        </div>
+        <div class="tool">
+          <div class="cell">
+            <img src="img/icons8-git-48.png" alt="git logo" />
+          </div>
+          <span class="label">GIT</span>
+        </div>
+        <div class="tool">
+          <div class="cell">
+            <img src="img/icons8-github-48.png" alt="github logo" />
+          </div>
+          <span class="label">GITHUB</span>
+        </div>
+        <div class="tool">
+          <div class="cell">
+            <img src="img/vercel.svg" alt="vercel logo" />
+          </div>
+          <span class="label">VERCEL</span>
+        </div>
+        <div class="tool">
+          <div class="cell">
+            <img src="img/icons8-adobe-photoshop-48.png" alt="photoshop logo" />
+          </div>
+          <span class="label">PS</span>
+        </div>
+        <div class="tool">
+          <div class="cell">
+            <img
+              src="img/icons8-adobe-illustrator-48.png"
+              alt="illustrator logo"
+            />
+          </div>
+          <span class="label">AI</span>
+        </div>
+        <div class="tool">
+          <div class="cell">
+            <img src="img/icons8-figma-48.png" alt="figma logo" />
+          </div>
+          <span class="label">FIGMA</span>
+        </div>
+      </div>
+    </section>
+
+    <!------------------------------ projects---------------------------------->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2>Our Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-image">
+              <img src="img/Portfolioweb.png" alt="Project 1" />
+            </div>
+            <div class="project-info">
+              <h3>Portfolio Website</h3>
+              <p>
+                A modern, responsive portfolio website showcasing our skills and
+                work.
+              </p>
+              <div class="project-tags">
+                <span class="taghtml">HTML</span>
+                <span class="tagcss">CSS</span>
+                <span class="tagjs">JavaScript</span>
+                <span class="taggithub">GitHub</span>
+                <span class="tagvercel">Vercel</span>
+              </div>
+              <a
+                href="https://erolvx-porfolio.vercel.app/"
+                class="btn-secondary"
+                >View Project</a
+              >
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-image">
+              <img src="img/uiuxjpg.jpg" alt="Project 2" />
+            </div>
+            <div class="project-info">
+              <h3>Payment & Dashboard UI/UX</h3>
+              <p>
+                Discover NexaPay’s intuitive financial dashboard. A UI/UX
+                concept built for clarity, control, and flow.
+              </p>
+
+              <div class="project-tags">
+                <span class="tagfigma">FIGMA</span>
+              </div>
+              <a href="#" class="btn btn-secondary">View Project</a>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-image">
+              <img src="img/graphic animation.jpg" alt="Project 3" />
+            </div>
+            <div class="project-info">
+              <h3>911 GT3 R Graphic Motion</h3>
+              <p>
+                Tap to ignite the Porsche 911 GT3 R Graphic Motion Experience a
+                refined blend of animated visuals, brand precision, and
+                interaction.
+              </p>
+              <div class="project-tags">
+                <span class="tagfigma">figma</span>
+                <span class="tagps">Adove Ps</span>
+                <span class="tagai">Adobe Ai</span>
+              </div>
+              <a href="#" class="btn btn-secondary">View Project</a>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-image">
+              <img src="img/project1.jpg" alt="Project 3" />
+            </div>
+            <div class="project-info">
+              <h3>BSIT Polo Shirt Mock-Up Design</h3>
+              <p>
+                A modern polo shirt concept for BS in Information Technology
+                designed to reflect tech identity and team pride.
+              </p>
+
+              <div class="project-tags">
+                <span class="tagps">Adobe Ps</span>
+                <span class="tagai">Adobe Ai</span>
+                <span class="tagfigma">Figma</span>
+              </div>
+              <a href="#" class="btn btn-secondary">View Project</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <h3>Contact Information</h3>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <p>
+                  <a href="mailto:contact@portfolio.com"
+                    >PIXELVX@portfolio.com</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Phone</h4>
+                <p><a href="">+63 055443321</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Location</h4>
+                <p>Guimaras, Philippines</p>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form">
+            <div class="form-group">
+              <input type="text" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Your Email" required />
+            </div>
+            <div class="form-group">
+              <textarea placeholder="Your Message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>PIXEL<span>VX</span></h4>
+            <p>Creating amazing web experiences since 2025.</p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#banner">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="https://github.com/EROLVX" title="GitHub"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a
+                href="http://www.linkedin.com/in/pixelvx-pixelvx-691a72392"
+                title="LinkedIn"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/erol.vx/?__pwa=1#"
+                title="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a
+                href="pixelvx04@gmail.com
+                                        "
+                title="Email"
+                ><i class="fas fa-envelope"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 PIXELVX. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Burger Menu Script -->
+    <script>
+      function toggleMenu() {
+        document.getElementById("nav-links").classList.toggle("active");
+      }
+    </script>
+
+    <script>
+      function toggleMenu() {
+        const navLinks = document.getElementById("nav-links");
+        navLinks.classList.toggle("active");
+      }
+
+      // ✅ Hide menu after clicking a link (phones)
+      document.querySelectorAll("#nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          const navLinks = document.getElementById("nav-links");
+          navLinks.classList.remove("active");
+        });
+      });
+    </script>
+
+    <!-- Theme Toggle Script -->
+    <script>
+      const themeToggle = document.getElementById("theme-toggle");
+      const html = document.documentElement;
+      const icon = themeToggle.querySelector("i");
+
+      // Load saved theme
+      const savedTheme = localStorage.getItem("theme") || "dark";
+      html.setAttribute("data-theme", savedTheme);
+      icon.className = savedTheme === "dark" ? "fas fa-moon" : "fas fa-sun";
+
+      themeToggle.addEventListener("click", () => {
+        const currentTheme = html.getAttribute("data-theme");
+        const newTheme = currentTheme === "dark" ? "light" : "dark";
+        html.setAttribute("data-theme", newTheme);
+        localStorage.setItem("theme", newTheme);
+        icon.className = newTheme === "dark" ? "fas fa-moon" : "fas fa-sun";
+      });
+    </script>
+  </body>
+</html>
