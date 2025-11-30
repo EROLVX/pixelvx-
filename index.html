@@ -84,6 +84,12 @@
     <section id="about" class="about">
       <div class="container">
         <h2>About Us</h2>
+        <p>
+          We combine expertise in web development, UI/UX design, project
+          management, and content creation to deliver refined digital solutions,
+          from responsive interfaces to impactful branding assets.
+        </p>
+
         <div class="team-container">
           <!-- UI/UX Designer Card -->
           <div class="team-card">
@@ -168,7 +174,7 @@
 
     <!------------------------------ tools---------------------------------->
     <section id="tools" class="tools-section">
-      <h2>Tools</h2>
+      <h1>Tools</h1>
       <p>
         We use industry-standard design and development tools to craft polished
         experiences, from responsive web layouts to custom branding assets.
@@ -191,6 +197,12 @@
             <img src="img/icons8-javascript-48.png" alt="figma logo" />
           </div>
           <span class="label">JavaScript</span>
+        </div>
+        <div class="tool">
+          <div class="cell">
+            <img src="img/icons8-vs-code-48.png" alt="Vs code logo" />
+          </div>
+          <span class="label">Vs Code</span>
         </div>
         <div class="tool">
           <div class="cell">
@@ -277,7 +289,11 @@
               <div class="project-tags">
                 <span class="tagfigma">FIGMA</span>
               </div>
-              <a href="#" class="btn btn-secondary">View Project</a>
+              <a
+                href="https://www.figma.com/design/JuXOyzqwJJiAv5zKfFBf1F/payment?node-id=41-3553&t=OhK15LlJmf7ftJgg-1"
+                class="btn btn-secondary"
+                >View Project</a
+              >
             </div>
           </div>
           <div class="project-card">
@@ -296,7 +312,11 @@
                 <span class="tagps">Adove Ps</span>
                 <span class="tagai">Adobe Ai</span>
               </div>
-              <a href="#" class="btn btn-secondary">View Project</a>
+              <a
+                href="https://www.figma.com/design/bA2tXJaCcIUX134Oi6bQt9/USER-INTERFACE?node-id=0-1&t=694MccL9Wfo5cAeB-1"
+                class="btn btn-secondary"
+                >View Project</a
+              >
             </div>
           </div>
           <div class="project-card">
@@ -315,7 +335,7 @@
                 <span class="tagai">Adobe Ai</span>
                 <span class="tagfigma">Figma</span>
               </div>
-              <a href="#" class="btn btn-secondary">View Project</a>
+              <a href="project.html" class="btn btn-secondary">View Project</a>
             </div>
           </div>
         </div>
@@ -458,6 +478,38 @@
         html.setAttribute("data-theme", newTheme);
         localStorage.setItem("theme", newTheme);
         icon.className = newTheme === "dark" ? "fas fa-moon" : "fas fa-sun";
+      });
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // Select all headings, paragraphs, spans, and key section elements
+        const faders = document.querySelectorAll(
+          "h1, h2, h3, h4, h5, p, span, \
+     #banner img, \
+     .team-card, \
+     .tools-section .cell, .tools-section .label, \
+     .project-card, \
+     .contact-item, .contact-form, \
+     .footer-section, .footer-bottom"
+        );
+
+        const appearOptions = { threshold: 0.1 };
+        const appearOnScroll = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) {
+              entry.target.classList.remove("visible"); // allows infinite animation
+              return;
+            }
+            entry.target.classList.add("visible"); // fade-up when visible
+          });
+        }, appearOptions);
+
+        // Add fade-up class and observe
+        faders.forEach((fader) => {
+          fader.classList.add("fade-up");
+          appearOnScroll.observe(fader);
+        });
       });
     </script>
   </body>
