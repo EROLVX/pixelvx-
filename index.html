@@ -375,15 +375,30 @@
               </div>
             </div>
           </div>
-          <form class="contact-form">
+          <form
+            class="contact-form"
+            action="mailto:yourgmail@gmail.com"
+            method="POST"
+            enctype="text/plain"
+          >
             <div class="form-group">
-              <input type="text" placeholder="Your Name" required />
+              <input type="text" name="name" placeholder="Your Name" required />
             </div>
             <div class="form-group">
-              <input type="email" placeholder="Your Email" required />
+              <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                required
+              />
             </div>
             <div class="form-group">
-              <textarea placeholder="Your Message" rows="5" required></textarea>
+              <textarea
+                name="message"
+                placeholder="Your Message"
+                rows="5"
+                required
+              ></textarea>
             </div>
             <button type="submit" class="btn btn-primary">Send Message</button>
           </form>
@@ -452,7 +467,6 @@
         navLinks.classList.toggle("active");
       }
 
-      // ✅ Hide menu after clicking a link (phones)
       document.querySelectorAll("#nav-links a").forEach((link) => {
         link.addEventListener("click", () => {
           const navLinks = document.getElementById("nav-links");
@@ -483,7 +497,6 @@
 
     <script>
       document.addEventListener("DOMContentLoaded", () => {
-        // Select all headings, paragraphs, spans, and key section elements
         const faders = document.querySelectorAll(
           "h1, h2, h3, h4, h5, p, span, \
      #banner img, \
@@ -498,10 +511,10 @@
         const appearOnScroll = new IntersectionObserver((entries) => {
           entries.forEach((entry) => {
             if (!entry.isIntersecting) {
-              entry.target.classList.remove("visible"); // allows infinite animation
+              entry.target.classList.remove("visible"); 
               return;
             }
-            entry.target.classList.add("visible"); // fade-up when visible
+            entry.target.classList.add("visible"); 
           });
         }, appearOptions);
 
